@@ -18,6 +18,8 @@ a.go:hover { background: #ff8dbf }
 a.second:hover { background: #ffffff18 }
 details { margin-top: 10px; max-width: 620px; font-size: 15px; color: var(--quiet) }
 summary { cursor: pointer }
+details.now { padding: 14px 18px; border-radius: 12px; box-shadow: inset 0 0 0 2px var(--rose); color: inherit }
+.started { margin: 10px 0 0; font-weight: 600 }
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px }
 small, .quiet { color: var(--quiet) }
 .shot { display: block; width: 100%; height: auto; margin-top: 40px; border: 1px solid var(--line); border-radius: 16px }
