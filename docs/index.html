@@ -13,9 +13,9 @@
 <h1>Your Drive and your computer, side by side</h1>
 <p class="lead">Nocturne is a free app for Windows and Mac that keeps folders in sync with Google Drive, backs them up, and moves files between Google accounts.</p>
 <a class="go" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe">Download for Windows</a>
-<a class="go second" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip">Download for Mac</a><br>
+<a class="go second" id="formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip">Download for Mac</a><br>
 <small>Windows 10 or 11, or macOS 13 or newer (Apple and Intel chips). The Mac version is new.</small>
-<details><summary>First time on a Mac</summary><ol><li>Open the downloaded file, then open <b>Nocturne Setup</b>. macOS says it can't check the app, because Nocturne isn't registered with Apple. Press <b>Done</b>.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and press <b>Open Anyway</b>.</li><li>Press <b>Install</b>. Only do this with a file from this page.</li></ol></details>
+<details id="mac"><summary>First time on a Mac</summary><p class="started" hidden>Your download has started. Do this next:</p><ol><li>Open the downloaded file, then open <b>Nocturne Setup</b>. macOS says it can't check the app, because Nocturne isn't registered with Apple. Press <b>Done</b>.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and press <b>Open Anyway</b>.</li><li>Press <b>Install</b>. Only do this with a file from this page.</li></ol></details>
 <img class="shot" src="main.png" width="1550" height="1000" alt="Nocturne's main window with one Google account on each side and a list of transfers below">
 
 <h2>What it does</h2>
@@ -33,4 +33,11 @@
 <p>You sign in on Google's own page. Your files travel directly between your computer and Google. Nocturne has no server, so its maker can't see your files or your account. The <a href="privacy.html">privacy policy</a> has the details.</p>
 </main>
 <footer>Nocturne is an independent app and is not made or endorsed by Google. Google Drive is a trademark of Google LLC. <a href="privacy.html">Privacy policy</a></footer>
-</div></body></html>
+</div>
+<script>
+// the download starts by itself; meanwhile, show what to do with it
+var steps = document.getElementById("mac");
+function show() { steps.open = true; steps.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }) }
+document.getElementById("formac").addEventListener("click", function () { steps.querySelector(".started").hidden = false; steps.classList.add("now"); setTimeout(show, 150) });
+if (location.hash == "#mac") show();
+</script></body></html>
