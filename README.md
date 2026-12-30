@@ -1,6 +1,6 @@
 # Nocturne
 
-Move files between Google accounts and your PC. Copy, move, sync, schedule and encrypt, with nothing ever erased for good.
+A free Windows app that keeps folders in sync with Google Drive, backs them up, and moves files between Google accounts and your PC.
 
 ![Nocturne](main.png)
 
@@ -14,8 +14,13 @@ Windows may show an "unknown publisher" warning, because the installer has no pa
 
 ## First start
 
-A short tour shows you around. The built-in guide then explains how to get your own free Google access ID, which takes about 10 minutes, and covers every feature.
+Press **Add account** and sign in on Google's own page. Google may warn that it hasn't verified this app, because it has not reviewed it yet. A short tour shows you around, and the built-in guide covers every feature.
 
-Your files travel only between Google and your PC. There is no tracking. Besides Google, the app contacts only GitHub, to look for updates.
+## Your files
+
+- Files travel only between Google and your PC. There is no server and no tracking. Besides Google, the app contacts only GitHub, to look for updates.
+- Copying and syncing send replaced and removed files to the trash or Recycle Bin. Only you can delete something forever, and the app asks first.
+
+[Website](https://nocturne.chinmaykotkar.in/) | [Privacy policy](https://nocturne.chinmaykotkar.in/privacy.html) | [Help](https://github.com/ChinmayKotkar/nocturne-downloads/issues)
 
 Nocturne is not made or endorsed by Google.
