@@ -1,6 +1,6 @@
 # Nocturne
 
-A free Windows app that keeps folders in sync with Google Drive, backs them up, and moves files between Google accounts and your PC.
+A free app for Windows and Mac that keeps folders in sync with Google Drive, backs them up, and moves files between Google accounts and your computer.
 
 ![Nocturne](main.png)
 
@@ -8,9 +8,13 @@ A free Windows app that keeps folders in sync with Google Drive, backs them up, 
 
 **[Download for Windows](https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe)** (Windows 10 or 11)
 
-This small installer fetches the newest version. It needs no admin rights, and the app updates itself afterwards. A Mac version is planned.
+**[Download for Mac](https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip)** (macOS 13 or newer, Apple and Intel chips)
+
+These small installers fetch the newest version, and the app updates itself afterwards. The Mac version is new.
 
 Windows may show an "unknown publisher" warning, because the installer has no paid code-signing certificate. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+
+On a Mac, macOS stops the installer the first time, because Nocturne isn't registered with Apple. Go to **System Settings > Privacy & Security** and press **Open Anyway**.
 
 ## First start
 
@@ -18,7 +22,7 @@ Press **Add account** and sign in on Google's own page. Google may warn that it 
 
 ## Your files
 
-- Files travel only between Google and your PC. There is no server and no tracking. Besides Google, the app contacts only GitHub, to look for updates.
+- Files travel only between Google and your computer. There is no server and no tracking. Besides Google, the app contacts only GitHub, to look for updates.
 - Copying and syncing send replaced and removed files to the trash or Recycle Bin. Only you can delete something forever, and the app asks first.
 
 [Website](https://nocturne.chinmaykotkar.in/) | [Privacy policy](https://nocturne.chinmaykotkar.in/privacy.html) | [Help](https://github.com/ChinmayKotkar/nocturne-downloads/issues)
