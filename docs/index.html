@@ -5,29 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nocturne: sync, back up and move Google Drive files</title>
 <meta name="description" content="A free app for Windows and Mac that syncs, backs up and moves files between Google Drive accounts and your computer.">
-<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg"><link rel="preload" href="fonts/bricolage-bold.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
 </head>
 <body><div class="wrap">
 <header><img src="icon.svg" alt=""><b>Nocturne</b><nav><a href="privacy.html">Privacy policy</a><a href="https://github.com/ChinmayKotkar/nocturne-downloads/issues">Help</a></nav></header>
 <main>
-<h1>Your Drive and your computer, side by side</h1>
-<p class="lead">Nocturne is a free app for Windows and Mac that keeps folders in sync with Google Drive, backs them up, and moves files between Google accounts.</p>
+<section class="hero">
+<h1>One account to another, in one go</h1>
+<p class="lead">Nocturne is a free app for Windows and Mac. It copies, syncs and backs up files between your Google Drives and your computer.</p>
 <a class="go" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe">Download for Windows</a>
-<a class="go second" id="formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip">Download for Mac</a><br>
+<a class="go second" id="formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip">Download for Mac</a>
 <small>Windows 10 or 11, or macOS 13 or newer (Apple and Intel chips). The Mac version is new.</small>
 <details id="mac"><summary>First time on a Mac</summary><p class="started" hidden>Your download has started. Do this next:</p><ol><li>Open the downloaded file, then open <b>Nocturne Setup</b>. macOS says it can't check the app, because Nocturne isn't registered with Apple. Press <b>Done</b>.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and press <b>Open Anyway</b>.</li><li>Press <b>Install</b>. Only do this with a file from this page.</li></ol></details>
-<img class="shot" src="main.png" width="1550" height="1000" alt="Nocturne's main window with one Google account on each side and a list of transfers below">
+</section>
 
-<h2>What it does</h2>
+<div class="flight" id="flight" aria-hidden="true">
+<div class="face">Old</div><div class="path"><div class="tail"></div><div class="ride"><i></i><b id="across">62% across</b></div></div><div class="face new">New</div>
+</div>
+<img class="shot" src="home.webp" width="1920" height="1200" alt="Nocturne's home screen: six things you can do, three places with their free space, a running transfer and a chart of what fills an account">
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><b>Add your accounts</b>You sign in on Google's own page. The app never sees your password.</li>
+<li><b>Click the files you want</b>Your old account is on one side, the new one or your computer on the other.</li>
+<li><b>Press Copy</b>The files go across with all their folders. The originals stay where they are.</li>
+</ol>
+<img class="shot" src="files.webp" width="1920" height="1200" loading="lazy" alt="Two accounts side by side. Two items are picked, and the line below says: now press Copy">
+
+<h2>What do you want to do?</h2>
+<dl class="jobs">
+<div><dt>Leave an old account</dt><dd><b>Move a whole account</b> copies its whole Google Drive to the new one. At the end you see if anything did not arrive.</dd></div>
+<div><dt>Have the same folder everywhere</dt><dd><b>Keep folders in sync</b> watches a folder on your computer and one in Google Drive. Change one, and the other changes too.</dd></div>
+<div><dt>Back up a folder</dt><dd>In <b>Keep folders in sync</b>, choose <b>Back up</b>. New and changed files then go to Google by themselves. Nothing is ever deleted there.</dd></div>
+<div><dt>Get free space</dt><dd><b>See your storage</b> shows what fills an account. <b>Find duplicates</b> finds files you have twice, and one copy always stays.</dd></div>
+</dl>
+
+<section class="pair">
+<div><h2>See when it will be done</h2><p>How much is left, how long it takes and how fast it goes. You can pause at any time.</p><p>Moving 1 TB or more? Google takes 750 GB a day from one account. Nocturne waits and goes on by itself.</p></div>
+<div class="crop short"><img src="now.webp" width="972" height="588" loading="lazy" alt="A transfer that is 59% across, with 13.1 GB and 5 minutes left at 46 MB a second"></div>
+</section>
+<section class="pair turned">
+<div><h2>Check that nothing is missing</h2><p>Put two to four folders side by side, from your computer and any of your accounts. You see what is missing in each.</p><p><b>Copy what's missing</b> fills the gaps. It never replaces or removes a file.</p></div>
+<div class="crop"><img src="compare.webp" width="1600" height="1040" loading="lazy" alt="Two folders compared, with the missing files marked"></div>
+</section>
+
+<h2>Also in the app</h2>
 <ul class="list">
-<li><b>Always-on sync</b>A folder on your computer and a Drive folder stay the same, both ways or one way.</li>
-<li><b>Scheduled backup</b>Copy new and changed files every few hours or every day.</li>
-<li><b>Account to account</b>Move files, folders or a whole Drive to another Google account.</li>
-<li><b>Instant search</b>Find a file on your computer and in all your accounts while you type.</li>
-<li><b>Storage chart</b>See what fills your Drive, and remove what you no longer need.</li>
-<li><b>Duplicate finder</b>Find files you have more than once. One copy always stays.</li>
-<li><b>Quick preview and undo</b>Look at a file with the Space key, and take back a change with one shortcut.</li>
-<li><b>Encrypted folders</b>Hide file names and contents, even from Google.</li>
+<li><b>Search everything</b>Find a file on your computer and in all your accounts while you type.</li>
+<li><b>Look before you copy</b>Press Space to see a photo or document without opening it.</li>
+<li><b>Take it back</b>Undo a move, a new name or a file you put in the trash.</li>
+<li><b>Lock a folder</b>Encrypted folders hide names and contents, even from Google.</li>
+<li><b>Carry on later</b>Close the app or restart, and unfinished transfers go on next time.</li>
+<li><b>Look, don't touch</b>Add an account as read-only, and nothing in it can change.</li>
 </ul>
 
 <h2>Why it asks for access to your Google Drive</h2>
@@ -38,8 +67,23 @@
 </div>
 <script>
 // the download starts by itself; meanwhile, show what to do with it
-var steps = document.getElementById("mac");
-function show() { steps.open = true; steps.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }) }
+var steps = document.getElementById("mac"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function show() { steps.open = true; steps.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "center" }) }
 document.getElementById("formac").addEventListener("click", function () { steps.querySelector(".started").hidden = false; steps.classList.add("now"); setTimeout(show, 150) });
 if (location.hash == "#mac") show();
+
+// the comet flies from the old account to the new one, while it can be seen
+var flight = document.getElementById("flight"), across = document.getElementById("across"), seen = false, from = 0;
+function fly(now) {
+  if (!seen) return;
+  var t = Math.min(((now - from) % 9000) / 7600, 1), p = 1 - Math.pow(1 - t, 1.6);  // a short rest at the end
+  flight.style.setProperty("--p", p);
+  across.textContent = p < 1 ? Math.round(p * 100) + "% across" : "All there";
+  requestAnimationFrame(fly);
+}
+if (!calm && "IntersectionObserver" in window) new IntersectionObserver(function (e) {
+  var was = seen;
+  seen = e[0].isIntersecting;
+  if (seen && !was) { from = performance.now() - 3400; requestAnimationFrame(fly) }
+}).observe(flight);
 </script></body></html>
