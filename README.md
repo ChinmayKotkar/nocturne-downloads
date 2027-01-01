@@ -28,3 +28,7 @@ Press **Add account** and sign in on Google's own page. Google may warn that it 
 [Website](https://nocturne.chinmaykotkar.in/) | [Privacy policy](https://nocturne.chinmaykotkar.in/privacy.html) | [Help](https://github.com/ChinmayKotkar/nocturne-downloads/issues)
 
 Nocturne is not made or endorsed by Google.
+
+## Licence
+
+Copyright (c) 2026-2027 Chinmay Kotkar. Nocturne is free to use, but its code and design may not be copied, changed, shared or sold. See [LICENSE.txt](LICENSE.txt). Open-source parts keep their own licences.
