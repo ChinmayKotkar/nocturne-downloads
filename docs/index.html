@@ -5,85 +5,127 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nocturne: sync, back up and move Google Drive files</title>
 <meta name="description" content="A free app for Windows and Mac that syncs, backs up and moves files between Google Drive accounts and your computer.">
-<link rel="icon" href="icon.svg"><link rel="preload" href="fonts/bricolage-bold.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg"><link rel="preload" href="fonts/outfit.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="style.css?v=df6c04c9">
 </head>
-<body><div class="wrap">
-<header><img src="icon.svg" alt=""><b>Nocturne</b><nav><a href="privacy.html">Privacy policy</a><a href="https://github.com/ChinmayKotkar/nocturne-downloads/issues">Help</a></nav></header>
+<body>
+<header><div class="wrap"><div class="side"><a class="more" href="#see">See the app</a><a class="more" href="#what">What it does</a><a href="privacy.html">Privacy policy</a></div><b class="name">Nocturne</b><div class="side"><a href="https://github.com/ChinmayKotkar/nocturne-downloads/issues">Help</a></div></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffc9ec"/></linearGradient><linearGradient id="trail" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ff9be0" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9a8ff"/><stop offset="1" stop-color="#5b35ff"/></linearGradient><linearGradient id="gp" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb3e0"/><stop offset="1" stop-color="#ff3fa8"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd0a8"/><stop offset="1" stop-color="#ff6a86"/></linearGradient><linearGradient id="gt" x1="0" x2="1"><stop stop-color="#a9b4ff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#ffb0e2"/></linearGradient>
+</defs><symbol id="win" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></symbol><symbol id="apple" viewBox="0 0 24 24"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76a4.24 4.24 0 0 0-3.58 2.18c-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13a9.4 9.4 0 0 0 1.2-2.47 3.84 3.84 0 0 1-2.3-3.47ZM14.2 6.13c.6-.74 1.01-1.75.9-2.77-.87.04-1.94.59-2.56 1.32-.56.64-1.05 1.68-.92 2.67.98.08 1.97-.49 2.58-1.22Z"/></symbol></svg>
 <main>
-<section class="hero">
-<h1>One account to another, in one go</h1>
-<p class="lead">Nocturne is a free app for Windows and Mac. It copies, syncs and backs up files between your Google Drives and your computer.</p>
-<a class="go" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe">Download for Windows</a>
-<a class="go second" id="formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip">Download for Mac</a>
-<small>Windows 10 or 11, or macOS 13 or newer (Apple and Intel chips). The Mac version is new.</small>
-<details id="mac"><summary>First time on a Mac</summary><p class="started" hidden>Your download has started. Do this next:</p><ol><li>Open the downloaded file, then open <b>Nocturne Setup</b>. macOS says it can't check the app, because Nocturne isn't registered with Apple. Press <b>Done</b>.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and press <b>Open Anyway</b>.</li><li>Press <b>Install</b>. Only do this with a file from this page.</li></ol></details>
+<section class="stage top"><canvas class="threads" aria-hidden="true"></canvas>
+<h1>Everything flows to your new account</h1>
+<p>Nocturne is a free app that copies, syncs and backs up files between your Google Drives and your computer.</p>
+<div class="line"><div class="ends"><span>Old account</span><span>New account</span></div><svg class="hub" viewBox="0 0 120 120" aria-hidden="true"><path d="M70 30a33 33 0 1 0 22 50a27 27 0 0 1-22-50z" fill="url(#moon)"/><path d="M54 78L86 44l5 5z" fill="url(#trail)"/><circle cx="90" cy="45" r="6" fill="#fff"/></svg></div>
+<div><div class="buttons"><a class="go" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe"><svg aria-hidden="true"><use href="#win"/></svg>Download for Windows</a><a class="go second formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a></div>
+<small>Free. Windows 10 or 11, or macOS 13 or newer (Apple and Intel chips).</small></div>
 </section>
 
-<div class="flight" id="flight" aria-hidden="true">
-<div class="face">Old</div><div class="path"><div class="tail"></div><div class="ride"><i></i><b id="across">62% across</b></div></div><div class="face new">New</div>
-</div>
-<img class="shot" src="home.webp" width="1920" height="1200" alt="Nocturne's home screen: six things you can do, three places with their free space, a running transfer and a chart of what fills an account">
-
-<h2>How it works</h2>
+<div class="wrap">
+<section class="view" id="see">
+<h2>Both sides, in one window</h2>
+<div class="tabs" role="tablist" aria-label="Pictures of the app"><button role="tab" aria-selected="true" aria-controls="p0" id="t0">Home</button><button role="tab" aria-selected="false" aria-controls="p1" id="t1" tabindex="-1">Copy files</button><button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1">Compare</button></div>
+<div class="screen"><img id="p0" class="on" src="home.webp?v=ed084ea0" width="1920" height="1178" alt="Nocturne's home screen: six things you can do, three places with their free space, a running transfer and a chart of what fills an account"><img id="p1" aria-hidden="true" src="files.webp?v=2665d23b" width="1920" height="1178" alt="Two accounts side by side. Two items are picked, and the line below says: now press Copy"><img id="p2" aria-hidden="true" src="compare.webp?v=bde50612" width="1680" height="980" alt="Two folders compared, with the missing files marked"></div>
 <ol class="steps">
-<li><b>Add your accounts</b>You sign in on Google's own page. The app never sees your password.</li>
-<li><b>Click the files you want</b>Your old account is on one side, the new one or your computer on the other.</li>
-<li><b>Press Copy</b>The files go across with all their folders. The originals stay where they are.</li>
+<li><h3>Add your accounts</h3><p>You sign in on Google's own page. The app never sees your password.</p></li>
+<li><h3>Click the files you want</h3><p>Your old account is on one side, the new one or your computer on the other.</p></li>
+<li><h3>Press Copy</h3><p>The files go across with all their folders. The originals stay where they are.</p></li>
 </ol>
-<img class="shot" src="files.webp" width="1920" height="1200" loading="lazy" alt="Two accounts side by side. Two items are picked, and the line below says: now press Copy">
+</section>
 
+<section class="part" id="what">
 <h2>What do you want to do?</h2>
-<dl class="jobs">
-<div><dt>Leave an old account</dt><dd><b>Move a whole account</b> copies its whole Google Drive to the new one. At the end you see if anything did not arrive.</dd></div>
-<div><dt>Have the same folder everywhere</dt><dd><b>Keep folders in sync</b> watches a folder on your computer and one in Google Drive. Change one, and the other changes too.</dd></div>
-<div><dt>Back up a folder</dt><dd>In <b>Keep folders in sync</b>, choose <b>Back up</b>. New and changed files then go to Google by themselves. Nothing is ever deleted there.</dd></div>
-<div><dt>Get free space</dt><dd><b>See your storage</b> shows what fills an account. <b>Find duplicates</b> finds files you have twice, and one copy always stays.</dd></div>
-</dl>
-
-<section class="pair">
-<div><h2>See when it will be done</h2><p>How much is left, how long it takes and how fast it goes. You can pause at any time.</p><p>Moving 1 TB or more? Google takes 750 GB a day from one account. Nocturne waits and goes on by itself.</p></div>
-<div class="crop short"><img src="now.webp" width="972" height="588" loading="lazy" alt="A transfer that is 59% across, with 13.1 GB and 5 minutes left at 46 MB a second"></div>
-</section>
-<section class="pair turned">
-<div><h2>Check that nothing is missing</h2><p>Put two to four folders side by side, from your computer and any of your accounts. You see what is missing in each.</p><p><b>Copy what's missing</b> fills the gaps. It never replaces or removes a file.</p></div>
-<div class="crop"><img src="compare.webp" width="1600" height="1040" loading="lazy" alt="Two folders compared, with the missing files marked"></div>
+<div class="tiles">
+<div class="tile big vio"><h3>Leave an old account</h3><p><b>Move a whole account</b> copies its whole Google Drive to the new one. At the end you see if anything did not arrive.</p><svg viewBox="0 0 660 180" aria-hidden="true"><g fill="none" stroke="url(#gt)" stroke-width="1.2" stroke-linecap="round"><path d="M0 6C210 6 230 88.0 330 88.0S450 6 660 6" stroke-opacity="0.18"/><path d="M0 10C210 10 230 88.1 330 88.1S450 77 660 77" stroke-opacity="0.28"/><path d="M0 14C210 14 230 88.2 330 88.2S450 149 660 149" stroke-opacity="0.38"/><path class="spark" d="M0 14C210 14 230 88.2 330 88.2S450 149 660 149" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-0.7s"/><path d="M0 19C210 19 230 88.3 330 88.3S450 48 660 48" stroke-opacity="0.48"/><path d="M0 23C210 23 230 88.4 330 88.4S450 119 660 119" stroke-opacity="0.58"/><path d="M0 27C210 27 230 88.5 330 88.5S450 19 660 19" stroke-opacity="0.68"/><path d="M0 31C210 31 230 88.6 330 88.6S450 90 660 90" stroke-opacity="0.18"/><path d="M0 35C210 35 230 88.7 330 88.7S450 161 660 161" stroke-opacity="0.28"/><path d="M0 40C210 40 230 88.8 330 88.8S450 61 660 61" stroke-opacity="0.38"/><path class="spark" d="M0 40C210 40 230 88.8 330 88.8S450 61 660 61" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-3.0s"/><path d="M0 44C210 44 230 88.9 330 88.9S450 132 660 132" stroke-opacity="0.48"/><path d="M0 48C210 48 230 89.0 330 89.0S450 31 660 31" stroke-opacity="0.58"/><path d="M0 52C210 52 230 89.1 330 89.1S450 103 660 103" stroke-opacity="0.68"/><path d="M0 56C210 56 230 89.2 330 89.2S450 174 660 174" stroke-opacity="0.18"/><path d="M0 61C210 61 230 89.3 330 89.3S450 73 660 73" stroke-opacity="0.28"/><path d="M0 65C210 65 230 89.4 330 89.4S450 145 660 145" stroke-opacity="0.38"/><path class="spark" d="M0 65C210 65 230 89.4 330 89.4S450 145 660 145" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-5.2s"/><path d="M0 69C210 69 230 89.5 330 89.5S450 44 660 44" stroke-opacity="0.48"/><path d="M0 73C210 73 230 89.6 330 89.6S450 115 660 115" stroke-opacity="0.58"/><path d="M0 77C210 77 230 89.7 330 89.7S450 14 660 14" stroke-opacity="0.68"/><path d="M0 82C210 82 230 89.8 330 89.8S450 86 660 86" stroke-opacity="0.18"/><path d="M0 86C210 86 230 89.9 330 89.9S450 157 660 157" stroke-opacity="0.28"/><path d="M0 90C210 90 230 90.0 330 90.0S450 56 660 56" stroke-opacity="0.38"/><path class="spark" d="M0 90C210 90 230 90.0 330 90.0S450 56 660 56" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-7.4s"/><path d="M0 94C210 94 230 90.1 330 90.1S450 128 660 128" stroke-opacity="0.48"/><path d="M0 98C210 98 230 90.2 330 90.2S450 27 660 27" stroke-opacity="0.58"/><path d="M0 103C210 103 230 90.3 330 90.3S450 98 660 98" stroke-opacity="0.68"/><path d="M0 107C210 107 230 90.4 330 90.4S450 170 660 170" stroke-opacity="0.18"/><path d="M0 111C210 111 230 90.5 330 90.5S450 69 660 69" stroke-opacity="0.28"/><path d="M0 115C210 115 230 90.6 330 90.6S450 140 660 140" stroke-opacity="0.38"/><path class="spark" d="M0 115C210 115 230 90.6 330 90.6S450 140 660 140" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-9.6s"/><path d="M0 119C210 119 230 90.7 330 90.7S450 40 660 40" stroke-opacity="0.48"/><path d="M0 124C210 124 230 90.8 330 90.8S450 111 660 111" stroke-opacity="0.58"/><path d="M0 128C210 128 230 90.9 330 90.9S450 10 660 10" stroke-opacity="0.68"/><path d="M0 132C210 132 230 91.0 330 91.0S450 82 660 82" stroke-opacity="0.18"/><path d="M0 136C210 136 230 91.1 330 91.1S450 153 660 153" stroke-opacity="0.28"/><path d="M0 140C210 140 230 91.2 330 91.2S450 52 660 52" stroke-opacity="0.38"/><path class="spark" d="M0 140C210 140 230 91.2 330 91.2S450 52 660 52" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-11.8s"/><path d="M0 145C210 145 230 91.3 330 91.3S450 124 660 124" stroke-opacity="0.48"/><path d="M0 149C210 149 230 91.4 330 91.4S450 23 660 23" stroke-opacity="0.58"/><path d="M0 153C210 153 230 91.5 330 91.5S450 94 660 94" stroke-opacity="0.68"/><path d="M0 157C210 157 230 91.6 330 91.6S450 166 660 166" stroke-opacity="0.18"/><path d="M0 161C210 161 230 91.7 330 91.7S450 65 660 65" stroke-opacity="0.28"/><path d="M0 166C210 166 230 91.8 330 91.8S450 136 660 136" stroke-opacity="0.38"/><path class="spark" d="M0 166C210 166 230 91.8 330 91.8S450 136 660 136" pathLength="100" stroke="#fff" stroke-width="2.4" style="animation-delay:-14.1s"/><path d="M0 170C210 170 230 91.9 330 91.9S450 35 660 35" stroke-opacity="0.48"/><path d="M0 174C210 174 230 92.0 330 92.0S450 107 660 107" stroke-opacity="0.58"/></g><rect x="292" y="52" width="76" height="76" rx="20" fill="#fff" opacity=".2"/><image href="icon.svg" x="297" y="57" width="66" height="66"/></svg></div>
+<div class="tile pnk"><h3>Get free space</h3><p><b>See your storage</b> shows what fills an account. <b>Find duplicates</b> finds files you have twice, and one copy always stays.</p><div class="chart"><svg viewBox="0 0 160 160" role="img" aria-label="54.9 GB used"><g fill="none" stroke-width="20" transform="rotate(-90 80 80)"><circle cx="80" cy="80" r="62" pathLength="100" stroke="#ff4fb4" stroke-dasharray="57.19 42.81" stroke-dashoffset="0.00"/><circle cx="80" cy="80" r="62" pathLength="100" stroke="#7f6bff" stroke-dasharray="21.49 78.51" stroke-dashoffset="-58.29"/><circle cx="80" cy="80" r="62" pathLength="100" stroke="#35b6ff" stroke-dasharray="10.19 89.81" stroke-dashoffset="-80.87"/><circle cx="80" cy="80" r="62" pathLength="100" stroke="#ffc15e" stroke-dasharray="3.27 96.73" stroke-dashoffset="-92.17"/><circle cx="80" cy="80" r="62" pathLength="100" stroke="#f3ecff" stroke-dasharray="2.36 97.64" stroke-dashoffset="-96.54"/></g><text x="80" y="84">54.9 GB</text><text class="sub" x="80" y="102">used</text></svg><ul><li style="--c:#ff4fb4">Videos<span>32.0 GB</span></li><li style="--c:#7f6bff">Photos<span>12.4 GB</span></li><li style="--c:#35b6ff">Other<span>6.2 GB</span></li><li style="--c:#ffc15e">Documents<span>2.4 GB</span></li><li style="--c:#f3ecff">Music<span>1.9 GB</span></li></ul></div></div>
+<div class="tile "><h3>Have the same folder everywhere</h3><p><b>Keep folders in sync</b> watches a folder on your computer and one in Google Drive. Change one, and the other changes too.</p><svg viewBox="0 0 300 130" aria-hidden="true"><path d="M4 42q0-10 10-10h22l10 12h40q10 0 10 10v46q0 10-10 10H14q-10 0-10-10z" fill="url(#gv)"/><path d="M204 42q0-10 10-10h22l10 12h40q10 0 10 10v46q0 10-10 10H214q-10 0-10-10z" fill="url(#gp)"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M112 62h74m-12-11 12 11-12 11M188 88h-74m12-11-12 11 12 11"/></g></svg></div>
+<div class="tile "><h3>Back up a folder</h3><p>In <b>Keep folders in sync</b>, choose <b>Back up</b>. New and changed files then go to Google by themselves. Nothing is ever deleted there.</p><svg viewBox="0 0 300 130" aria-hidden="true"><path d="M4 42q0-10 10-10h22l10 12h40q10 0 10 10v46q0 10-10 10H14q-10 0-10-10z" fill="url(#go)"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M112 76h74m-12-11 12 11-12 11"/></g><path d="M216 112a23 23 0 0 1-2-46 32 32 0 0 1 60-4 25 25 0 0 1-2 50z" fill="#fff"/></svg></div>
+<div class="tile"><h3>Check that nothing is missing</h3><p>Put two to four folders side by side. <b>Copy what's missing</b> fills the gaps, and never replaces or removes a file.</p><svg viewBox="0 0 300 130" aria-hidden="true"><rect x="4" y="6" width="134" height="26" rx="9" fill="url(#gv)" stroke="none" stroke-width="2.500" stroke-dasharray="6 6"/><rect x="160" y="6" width="134" height="26" rx="9" fill="url(#gv)" stroke="none" stroke-width="2.500" stroke-dasharray="6 6"/><rect x="4" y="42" width="134" height="26" rx="9" fill="url(#gv)" stroke="none" stroke-width="2.500" stroke-dasharray="6 6"/><rect x="160" y="42" width="134" height="26" rx="9" fill="none" stroke="#ff8fce" stroke-width="2.500" stroke-dasharray="6 6"/><rect x="4" y="78" width="134" height="26" rx="9" fill="url(#gv)" stroke="none" stroke-width="2.500" stroke-dasharray="6 6"/><rect x="160" y="78" width="134" height="26" rx="9" fill="url(#gv)" stroke="none" stroke-width="2.500" stroke-dasharray="6 6"/></svg></div>
+<div class="tile blu"><span class="huge">1 TB+</span><h3>Big moves are fine</h3><p>Google takes 750 GB a day from one account. Nocturne waits and goes on by itself.</p></div>
+<div class="tile big half"><div><h3>See when it will be done</h3><p>How much is left, how long it takes and how fast it goes. You can pause at any time.</p></div><div class="shot"><img src="now.webp?v=ab54775f" width="996" height="588" alt="A transfer that is 59% across, with 13.1 GB and 5 minutes left at 46 MB a second"></div></div>
+</div>
 </section>
 
+<section class="part">
 <h2>Also in the app</h2>
 <ul class="list">
-<li><b>Search everything</b>Find a file on your computer and in all your accounts while you type.</li>
-<li><b>Look before you copy</b>Press Space to see a photo or document without opening it.</li>
-<li><b>Take it back</b>Undo a move, a new name or a file you put in the trash.</li>
-<li><b>Lock a folder</b>Encrypted folders hide names and contents, even from Google.</li>
-<li><b>Carry on later</b>Close the app or restart, and unfinished transfers go on next time.</li>
-<li><b>Look, don't touch</b>Add an account as read-only, and nothing in it can change.</li>
+<li><b>Search everything</b><span>Find a file on your computer and in all your accounts while you type.</span></li>
+<li><b>Look before you copy</b><span>Press Space to see a photo or document without opening it.</span></li>
+<li><b>Take it back</b><span>Undo a move, a new name or a file you put in the trash.</span></li>
+<li><b>Lock a folder</b><span>Encrypted folders hide names and contents, even from Google.</span></li>
+<li><b>Carry on later</b><span>Close the app or restart, and unfinished transfers go on next time.</span></li>
+<li><b>Look, don't touch</b><span>Add an account as read-only, and nothing in it can change.</span></li>
 </ul>
+</section>
 
+<section class="part why">
 <h2>Why it asks for access to your Google Drive</h2>
-<p>Nocturne shows your Drive files and copies, syncs, renames or removes the ones you choose. To do that with files you already have, it needs Google's permission to see and manage your Drive. If you only want to copy files out of an account, you can add it as read-only, and Google then blocks any change.</p>
-<p>You sign in on Google's own page. Your files travel directly between your computer and Google. Nocturne has no server, so its maker can't see your files or your account. The <a href="privacy.html">privacy policy</a> has the details.</p>
-</main>
-<footer>Nocturne is an independent app and is not made or endorsed by Google. Google Drive is a trademark of Google LLC. <a href="privacy.html">Privacy policy</a></footer>
+<div><p>Nocturne shows your Drive files and copies, syncs, renames or removes the ones you choose. To do that with files you already have, it needs Google's permission to see and manage your Drive. If you only want to copy files out of an account, you can add it as read-only, and Google then blocks any change.</p>
+<p>You sign in on Google's own page. Your files travel directly between your computer and Google. Nocturne has no server, so its maker can't see your files or your account. The <a href="privacy.html">privacy policy</a> has the details.</p></div>
+</section>
 </div>
+
+<section class="stage end" id="download"><canvas class="threads" data-tree aria-hidden="true"></canvas>
+<h2>Start the move</h2>
+<div class="line"><svg class="hub" viewBox="0 0 120 120" aria-hidden="true"><path d="M70 30a33 33 0 1 0 22 50a27 27 0 0 1-22-50z" fill="url(#moon)"/><path d="M54 78L86 44l5 5z" fill="url(#trail)"/><circle cx="90" cy="45" r="6" fill="#fff"/></svg></div>
+<div class="buttons"><a class="go" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup.exe"><svg aria-hidden="true"><use href="#win"/></svg>Download for Windows</a><a class="go second formac" href="https://github.com/ChinmayKotkar/nocturne-downloads/releases/download/setup/NocturneSetup-mac.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a></div>
+<small>Free. Windows 10 or 11, or macOS 13 or newer (Apple and Intel chips).</small>
+</section>
+<div class="wrap"><div class="mac" id="mac"><h3>First time on a Mac</h3><p class="started" role="status"></p><ol><li>Open the downloaded file, then open <b>Nocturne Setup</b>. macOS says it can't check the app, because Nocturne isn't registered with Apple. Press <b>Done</b>.</li><li>Go to <b>System Settings</b>, then <b>Privacy &amp; Security</b>. Scroll down and press <b>Open Anyway</b>.</li><li>Press <b>Install</b>. Only do this with a file from this page.</li></ol></div></div>
+</main>
+<footer><p>Nocturne is an independent app and is not made or endorsed by Google. Google Drive is a trademark of Google LLC. <a href="privacy.html">Privacy policy</a></p></footer>
+<script src="streams.js?v=405d98f5"></script><script src="air.js?v=8a72f563"></script>
 <script>
 // the download starts by itself; meanwhile, show what to do with it
-var steps = document.getElementById("mac"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-function show() { steps.open = true; steps.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "center" }) }
-document.getElementById("formac").addEventListener("click", function () { steps.querySelector(".started").hidden = false; steps.classList.add("now"); setTimeout(show, 150) });
-if (location.hash == "#mac") show();
+var guide = document.getElementById("mac"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".formac").forEach(function (b) { b.addEventListener("click", function () {
+  guide.classList.add("now"); guide.querySelector(".started").textContent = "Your download has started. Do this next:";
+  setTimeout(function () { guide.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "center" }) }, 900);  // after the wave
+}) });
 
-// the comet flies from the old account to the new one, while it can be seen
-var flight = document.getElementById("flight"), across = document.getElementById("across"), seen = false, from = 0;
-function fly(now) {
-  if (!seen) return;
-  var t = Math.min(((now - from) % 9000) / 7600, 1), p = 1 - Math.pow(1 - t, 1.6);  // a short rest at the end
-  flight.style.setProperty("--p", p);
-  across.textContent = p < 1 ? Math.round(p * 100) + "% across" : "All there";
-  requestAnimationFrame(fly);
+// parts of the page come out of thin air as they are reached; the app pictures form out of dust (air.js)
+if (!calm && "IntersectionObserver" in window) {
+  var air = new IntersectionObserver(function (all) { all.forEach(function (e) {
+    if (!e.isIntersecting) return;
+    air.unobserve(e.target);
+    if (e.target.matches(".dust")) form(e.target); else e.target.classList.remove("below");
+  }) }, { rootMargin: "0px 0px -22% 0px" });
+  document.querySelectorAll(".screen, .half .shot, .steps li, .tile, .list, .why").forEach(function (e) {
+    if (e.getBoundingClientRect().top < innerHeight * .78) return;
+    if (e.matches(".screen, .shot")) e.classList.add("dust"); else e.classList.add("rise", "below");
+    air.observe(e);
+  });
 }
-if (!calm && "IntersectionObserver" in window) new IntersectionObserver(function (e) {
-  var was = seen;
-  seen = e[0].isIntersecting;
-  if (seen && !was) { from = performance.now() - 3400; requestAnimationFrame(fly) }
-}).observe(flight);
-</script></body></html>
+
+// the three pictures of the app: they change by themselves, and wait while someone looks at or uses them
+var tabs = [].slice.call(document.querySelectorAll("[role=tab]")), pics = [].slice.call(document.querySelectorAll(".screen img"));
+var bar = document.querySelector(".tabs"), box = document.querySelector(".screen"), now = 0, next, seen = false, held = false;
+function slide() { bar.style.setProperty("--x", tabs[now].offsetLeft + "px"); bar.style.setProperty("--w", tabs[now].offsetWidth + "px") }
+function pick(n) {
+  if (n != now) {
+    pics.forEach(function (p, i) { p.className = i == n ? "on" : i == now ? "was" : ""; p.setAttribute("aria-hidden", i != n) });
+    tabs.forEach(function (t, i) { t.setAttribute("aria-selected", i == n); t.tabIndex = i == n ? 0 : -1 });
+    now = n; bar.classList.add("moved"); slide();
+  }
+  wait();
+}
+function wait() { clearTimeout(next); if (seen && !held && !calm) next = setTimeout(function () { pick((now + 1) % 3) }, 4500) }
+tabs.forEach(function (t, i) {
+  t.addEventListener("click", function () { pick(i) });
+  t.addEventListener("keydown", function (e) {
+    var n = e.key == "ArrowRight" ? i + 1 : e.key == "ArrowLeft" ? i + 2 : -1;
+    if (n >= 0) { pick(n % 3); tabs[n % 3].focus() }
+  });
+});
+[bar, box].forEach(function (e) {
+  e.addEventListener("pointerenter", function (p) { if (p.pointerType == "mouse") { held = true; wait() } });
+  e.addEventListener("pointerleave", function () { held = false; wait() });
+});
+bar.addEventListener("focusin", function () { if (bar.querySelector(":focus-visible")) { held = true; wait() } });
+bar.addEventListener("focusout", function () { held = false; wait() });
+slide(); addEventListener("resize", slide); document.fonts.ready.then(slide);
+if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; wait() }, { threshold: .25 }).observe(box);
+</script>
+</body></html>
