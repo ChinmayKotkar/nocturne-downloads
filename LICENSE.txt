@@ -1,0 +1,45 @@
+Nocturne Licence
+Copyright (c) 2026-2027 Chinmay Kotkar. All rights reserved.
+
+By installing or using Nocturne you accept these terms.
+
+1. What this covers
+"Nocturne" means the Nocturne app, its installers and updates, its source code,
+its website, and its name, logo and design, except the parts by other people:
+those listed in NOTICE.txt, and the website's fonts (see site/fonts/OFL.txt).
+
+2. What you may do
+You may download, install and use Nocturne for free, on as many of your own
+computers as you like, at home or at work. You may make the copies that
+installing, running and backing it up need. Your files stay yours.
+
+3. What you may not do without written permission from Chinmay Kotkar
+  a. Copy Nocturne's source code or design, or any substantial part of them,
+     into another app, website or repository.
+  b. Share, upload, sell, rent or sublicense Nocturne, changed or not.
+     You may share a link to its official download page.
+  c. Change Nocturne or make another app based on it.
+  d. Take Nocturne apart to recover its source code.
+  e. Use the Nocturne name or logo for another product, remove this notice, or
+     present Nocturne as your own work.
+Being able to see some of the code does not give permission to reuse it.
+
+4. Parts by other people
+The parts by other people belong to their authors and keep their own
+licences. Nothing here limits the rights those licences give you. In particular,
+you may replace the Qt and PySide6 libraries with your own versions, change
+Nocturne for your own use as far as that needs, and take it apart to find and
+fix problems with such changes.
+
+5. Ending
+Your permission ends if you break these terms. You must then stop using Nocturne
+and delete your copies.
+
+6. No warranty
+Nocturne is provided "as is", without warranty of any kind, express or implied.
+Keep a backup of important files. As far as the law allows, Chinmay Kotkar is
+not liable for any claim, loss or damage, including lost data, arising from
+Nocturne or its use.
+
+Rights that the law gives you and that cannot be limited by a licence are not
+affected.
